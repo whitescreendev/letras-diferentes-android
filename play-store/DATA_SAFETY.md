@@ -13,5 +13,5 @@ Based on audited V1 app architecture, final verification requires successful bui
 | Ads, analytics, account backend | None in app | No ads/login/account deletion feature |
 | Backup | allowBackup=false and explicit backup/device-transfer exclusions | Local data intended to remain on device; user can clear storage |
 
-Do not check "no data collected or shared" blindly. Review the Play definitions and user-initiated/external service exceptions, including speech, with the owner. Generated privacy page must be published and verified. Owner must supply a support/privacy contact and confirm developer account identity.
+Do not check "no data collected or shared" blindly. Review the Play definitions and user-initiated/external service exceptions, including speech, with the owner. Generated privacy page must be published and verified. Owner confirmed support/privacy contact whitescreen.dev@gmail.com and permanent package ID co.letrasdiferentes.android; developer account identity verification is still pending.
 Documentation: https://support.google.com/googleplay/android-developer/answer/10787469 ; https://support.google.com/googleplay/android-developer/answer/10144311 ; https://support.google.com/googleplay/android-developer/answer/9859455

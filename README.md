@@ -5,7 +5,7 @@ Official Android application in development, isolated from the production websit
 - Website: https://letrasdiferentes.co/
 - Frozen web baseline: [6a79cdf48b20696e643145ddefebfd10b28360de](https://github.com/LetrasDiferentess/letrasdiferentess.github.io/commit/6a79cdf48b20696e643145ddefebfd10b28360de).
 - Native Java Android shell loads bundled local web assets. Three existing locales, four original tabs, original Unicode engines.
-- Target/compile API 36, minSdk 26, versionName 1.0.0. Provisional applicationId: co.letrasdiferentes.android. Confirm package identity with owner before Play submission.
+- Target/compile API 36, minSdk 26, versionName 1.0.0. Owner-confirmed applicationId: co.letrasdiferentes.android. Official support: whitescreen.dev@gmail.com.
 - The same nine existing handwriting fonts are bundled with their licenses from a pinned Google Fonts revision. No direct internet permission; external voice and browser providers may independently use a network. No ads, analytics, account backend, or extra features.
 - Research library remains on official site and is opened externally. Website deployment files are not included in Android project.
 

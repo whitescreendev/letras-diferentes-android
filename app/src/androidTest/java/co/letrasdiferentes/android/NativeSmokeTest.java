@@ -13,6 +13,8 @@ import android.view.ViewGroup;
 import android.webkit.WebView;
 import androidx.test.platform.app.InstrumentationRegistry;
 import androidx.test.uiautomator.UiDevice;
+import androidx.test.uiautomator.By;
+import androidx.test.uiautomator.UiObject2;
 import org.json.JSONArray;
 import org.json.JSONObject;
 import org.junit.Test;
@@ -64,6 +66,8 @@ public class NativeSmokeTest {
     }
     private void tab(String key) throws Exception {
         assertEquals("true",eval("(()=>{document.querySelector('.lf-tab[data-tab="+key+"]').click();return true;})()"));
+        awaitTrue("document.querySelector('.lf-tab[data-tab="+key+"]').classList.contains('lf-active')");
+        SystemClock.sleep(700);
     }
     private void click(String id) throws Exception {
         assertEquals("true",eval("(()=>{const e=document.getElementById("+JSONObject.quote(id)+");e.click();return true;})()"));
@@ -105,13 +109,26 @@ public class NativeSmokeTest {
         fail("App did not resume after system UI");
     }
     private void tapSelector(String css) throws Exception {
-        String coords=eval("(()=>{const e=document.querySelector("+JSONObject.quote(css)+");e.scrollIntoView({block:'center',behavior:'instant'});const r=e.getBoundingClientRect();return [r.left+r.width/2,r.top+r.height/2,innerWidth,innerHeight];})()");
+        eval("(()=>{const e=document.querySelector("+JSONObject.quote(css)+");e.scrollIntoView({block:'center',behavior:'instant'});return true;})()");
+        SystemClock.sleep(1300);
+        device.waitForIdle(3000);
+        String coords=eval("(()=>{const e=document.querySelector("+JSONObject.quote(css)+");const r=e.getBoundingClientRect();const x=r.left+r.width/2,y=r.top+r.height/2;const hit=document.elementFromPoint(x,y);return [x,y,innerWidth,innerHeight,!!hit&&!!hit.closest("+JSONObject.quote(css)+")];})()");
         JSONArray a=new JSONArray(coords);
+        assertTrue("Target must be visible and not obscured by another HTML element: "+coords,a.getBoolean(4));
+        UiObject2 accessible=device.findObject(By.text("Escolher arquivo"));
+        if(accessible!=null) {
+            System.out.println("TAP accessible bounds "+accessible.getVisibleBounds());
+            accessible.click();return;
+        }
         int[] bounds=new int[4];
         inst.runOnMainSync(()->{int[] xy=new int[2];web.getLocationOnScreen(xy);bounds[0]=xy[0];bounds[1]=xy[1];bounds[2]=web.getWidth();bounds[3]=web.getHeight();});
-        device.click(bounds[0]+(int)(a.getDouble(0)*bounds[2]/a.getDouble(2)),bounds[1]+(int)(a.getDouble(1)*bounds[3]/a.getDouble(3)));
+        double scale=bounds[2]/a.getDouble(2);
+        int x=bounds[0]+(int)(a.getDouble(0)*scale), y=bounds[1]+(int)(a.getDouble(1)*scale);
+        System.out.println("TAP actual selector "+css+" "+coords+" @ "+x+","+y);
+        assertTrue("Coordinate tap "+css,device.click(x,y));
     }
     private void screenshot(String name) {
+        SystemClock.sleep(1200);
         java.io.File dir=new java.io.File(context.getExternalFilesDir(null),"emulator-qa");
         dir.mkdirs();
         assertTrue("Capture screenshot "+name,device.takeScreenshot(new java.io.File(dir,name+".png")));
@@ -136,14 +153,13 @@ public class NativeSmokeTest {
             System.out.println("PASS 9 local fonts");
             tab("quick");setInput("quick-input","Ação Brasil");
             awaitTrue("document.getElementById('quick-grid').__fsdRawValue==='Ação Brasil'");
-            click("quick-copy");assertClipboard("Ação Brasil");
             click("fsd-aesthetic-generate");awaitTrue("!!document.getElementById('fsd-aesthetic-output').textContent.trim()");
-            System.out.println("PASS quick, aesthetic, Android clipboard");screenshot("quick");
-            tab("bio");setInput("bio-input","Brasil\nCriador");click("bio-copy");assertClipboard("Brasil\nCriador");
-            screenshot("bio");
+            screenshot("quick");click("quick-copy");assertClipboard("Ação Brasil");SystemClock.sleep(6500);
+            System.out.println("PASS quick, aesthetic, Android clipboard");
+            tab("bio");setInput("bio-input","Brasil\nCriador");screenshot("bio");click("bio-copy");assertClipboard("Brasil\nCriador");SystemClock.sleep(6500);
             tab("pro");setInput("lf194-input","Brasil");click("lf194-btn-random");awaitTrue("!!document.getElementById('lf194-preview').textContent.trim()");
             System.out.println("PASS bio and game");screenshot("game");
-            tab("writer");setInput("tw-editor","João — café");click("tw-btn-copy");assertClipboard("João — café");
+            tab("writer");setInput("tw-editor","João — café");click("tw-btn-copy");assertClipboard("João — café");SystemClock.sleep(6500);
             // Real WebView File parser, including Unicode; actual picker is exercised separately.
             eval("(()=>{const dt=new DataTransfer();dt.items.add(new File(['Olá, São Paulo!'],'fixture.txt',{type:'text/plain'}));const input=document.getElementById('tw-file-input');input.files=dt.files;input.dispatchEvent(new Event('change',{bubbles:true}));return true;})()");
             awaitTrue("document.getElementById('tw-editor').value==='Olá, São Paulo!'");
@@ -160,7 +176,9 @@ public class NativeSmokeTest {
             eval("LDNative.cancelFile("+JSONObject.quote(token)+");true");
             System.out.println("PASS JS-to-native staging and content provider");
             // Exercise actual Android file chooser with a trusted touch.
-            click("tw-btn-upload");
+            eval("document.getElementById('tw-upload-panel').style.display==='none' && document.getElementById('tw-btn-upload').click();true");
+            awaitTrue("!!document.getElementById('tw-upload-area').getBoundingClientRect().height");
+            screenshot("before-picker");
             tapSelector("#tw-upload-area button");
             requireSystemUi("open-document picker",true);returnToApp();
             eval("window.LDAndroidRuntime.saveBlob(new Blob(['Hello'],{type:'text/plain'}),'probe.txt');true");

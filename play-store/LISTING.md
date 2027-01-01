@@ -54,9 +54,9 @@ La compatibilidad y apariencia dependen del dispositivo y del servicio de destin
 ## Setup (verify in owner Play Console)
 - App, free, category Tools (or Productivity if the owner prefers emphasis on text editing).
 - Default locale pt-BR, add en-US/es-MX translations.
-- Package co.letrasdiferentes.android — owner must confirm before first submission.
+- Package co.letrasdiferentes.android — confirmed by owner on 2027-01-01.
 - Ads: no. App access: no login or restricted access. No in-app purchases.
-- Support email: owner must provide and verify; website https://letrasdiferentes.co/.
+- Support email: whitescreen.dev@gmail.com (owner-confirmed; verify in Play Console); website https://letrasdiferentes.co/.
 - Privacy policy: public HTTPS page required. Source prepared at `docs/privacy/index.html`; GitHub Pages publication and public access must be verified first. Do not use raw GitHub file as the public policy.
 - Target audience / IARC questionnaire: owner must complete honestly; do not select child-directed distribution unless intended and policy-reviewed.
 - Data safety: preliminary only. Direct app code runs on device and has no direct internet permission; no ad/analytics SDK, login or backend. Optional Android speech provider and user-initiated share/save/external links must be evaluated against the form before final declarations. See `DATA_SAFETY.md`.
