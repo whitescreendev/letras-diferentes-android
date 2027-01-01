@@ -32,6 +32,17 @@ jobs:
         if: always()
         run: |
           find app/build -path "*/lint-results-debug.txt" -print -exec cat {} \; 2>/dev/null || true
+      - name: Inspect APK and AAB artifacts
+        run: |
+          apk=app/build/outputs/apk/debug/app-debug.apk
+          aab=app/build/outputs/bundle/release/app-release.aab
+          ls -lh "$apk" "$aab"
+          sha256sum "$apk" "$aab"
+          unzip -tq "$apk"
+          unzip -tq "$aab"
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump badging "$apk" > /tmp/ld-badging.txt
+          head -40 /tmp/ld-badging.txt
+          "$ANDROID_HOME/build-tools/36.0.0/aapt" dump permissions "$apk"
       - name: Upload debug APK and unsigned release AAB
         uses: actions/upload-artifact@v4
         with:
