@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Adapted from the project's original favicon.svg, in the adaptive-icon safe area. -->
+    <path android:fillColor="#FFD600" android:pathData="M35,31 L45,31 L45,70 L70,70 L70,79 L35,79 Z"/>
+    <path android:fillColor="#FFD600" android:pathData="M72,30 A8,8 0,1 1,72 46 A8,8 0,1 1,72 30 Z"/>
+</vector>

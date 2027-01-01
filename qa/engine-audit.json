@@ -1,0 +1,181 @@
+{
+  "symbolTables": {
+    "generator": {
+      "entries": 3418,
+      "unique": 3418
+    },
+    "writer": {
+      "entries": 3418,
+      "unique": 3418
+    },
+    "identical": true
+  },
+  "locales": [
+    {
+      "page": "index.html",
+      "lang": "pt-BR",
+      "market": "pt-BR",
+      "groups": {
+        "quick": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "bio": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "game": {
+          "sourceEntries": 300,
+          "marketEntries": 300,
+          "uniqueNames": 300,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "writer": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        }
+      }
+    },
+    {
+      "page": "us/index.html",
+      "lang": "en-US",
+      "market": "en",
+      "groups": {
+        "quick": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Bold",
+          "samples": {
+            "Brasil": "𝐁𝐫𝐚𝐬𝐢𝐥",
+            "Ação": "𝐀𝐜̧𝐚̃𝐨",
+            "João": "𝐉𝐨𝐚̃𝐨",
+            "ABCabc123": "𝐀𝐁𝐂𝐚𝐛𝐜𝟏𝟐𝟑"
+          }
+        },
+        "bio": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Bold",
+          "samples": {
+            "Brasil": "𝐁𝐫𝐚𝐬𝐢𝐥",
+            "Ação": "𝐀𝐜̧𝐚̃𝐨",
+            "João": "𝐉𝐨𝐚̃𝐨",
+            "ABCabc123": "𝐀𝐁𝐂𝐚𝐛𝐜𝟏𝟐𝟑"
+          }
+        },
+        "game": {
+          "sourceEntries": 300,
+          "marketEntries": 300,
+          "uniqueNames": 300,
+          "firstStyle": "Bold",
+          "samples": {
+            "Brasil": "𝐁𝐫𝐚𝐬𝐢𝐥",
+            "Ação": "𝐀𝐜̧𝐚̃𝐨",
+            "João": "𝐉𝐨𝐚̃𝐨",
+            "ABCabc123": "𝐀𝐁𝐂𝐚𝐛𝐜𝟏𝟐𝟑"
+          }
+        },
+        "writer": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Bold",
+          "samples": {
+            "Brasil": "𝐁𝐫𝐚𝐬𝐢𝐥",
+            "Ação": "𝐀𝐜̧𝐚̃𝐨",
+            "João": "𝐉𝐨𝐚̃𝐨",
+            "ABCabc123": "𝐀𝐁𝐂𝐚𝐛𝐜𝟏𝟐𝟑"
+          }
+        }
+      }
+    },
+    {
+      "page": "mx/index.html",
+      "lang": "es-MX",
+      "market": "es-bonitas",
+      "groups": {
+        "quick": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "bio": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "game": {
+          "sourceEntries": 300,
+          "marketEntries": 300,
+          "uniqueNames": 300,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        },
+        "writer": {
+          "sourceEntries": 300,
+          "marketEntries": 316,
+          "uniqueNames": 316,
+          "firstStyle": "Script",
+          "samples": {
+            "Brasil": "ℬ𝓇𝒶𝓈𝒾𝓁",
+            "Ação": "𝒜𝒸̧𝒶̃ℴ",
+            "João": "𝒥ℴ𝒶̃ℴ",
+            "ABCabc123": "𝒜ℬ𝒞𝒶𝒷𝒸123"
+          }
+        }
+      }
+    }
+  ],
+  "method": "Executed original market engine and mapping definitions in isolated Node VM; not a full browser/WebView flow."
+}

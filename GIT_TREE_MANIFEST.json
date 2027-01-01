@@ -1,0 +1,962 @@
+[
+  {
+    "path": ".github/workflows/domain-migration-audit.yml",
+    "mode": "100644",
+    "size": 3341,
+    "sha": "4736f12ec5ba376527a5ba26c73f6514a610d6e4"
+  },
+  {
+    "path": ".github/workflows/locale-library-navigation.yml",
+    "mode": "100644",
+    "size": 1504,
+    "sha": "a8eada2c84ce7ef19b3672b54e4a6a874583725d"
+  },
+  {
+    "path": ".github/workflows/mx-seo-audit.yml",
+    "mode": "100644",
+    "size": 1289,
+    "sha": "c4fd0644d65e07cb493799594791318d064b4307"
+  },
+  {
+    "path": ".github/workflows/pages.yml",
+    "mode": "100644",
+    "size": 695,
+    "sha": "8b1843a696e5670b668a19145a1422e1150580f2"
+  },
+  {
+    "path": ".github/workflows/seo-audit.yml",
+    "mode": "100644",
+    "size": 2475,
+    "sha": "8f64b15705ca0ef289e7e3f79296c08e9f26426f"
+  },
+  {
+    "path": ".github/workflows/tool-locales.yml",
+    "mode": "100644",
+    "size": 1222,
+    "sha": "d5682838092e14477afe95b061c503a30aff0b7e"
+  },
+  {
+    "path": ".github/workflows/unicode-library-link-policy.yml",
+    "mode": "100644",
+    "size": 4575,
+    "sha": "f66386437411e366a58c1c011437a6595ebc8628"
+  },
+  {
+    "path": ".github/workflows/us-library-audit.yml",
+    "mode": "100644",
+    "size": 1276,
+    "sha": "55c0fdf09ee495642d8efc06765d93d2c4c88e42"
+  },
+  {
+    "path": ".github/workflows/us-seo-audit.yml",
+    "mode": "100644",
+    "size": 3367,
+    "sha": "507d4edb71a6623ff9294c2fec45786ebd8d90df"
+  },
+  {
+    "path": ".nojekyll",
+    "mode": "100644",
+    "size": 0,
+    "sha": "e69de29bb2d1d6434b8b29ae775ad8c2e48c5391"
+  },
+  {
+    "path": "AGENTS.md",
+    "mode": "100644",
+    "size": 3699,
+    "sha": "17ef196890d69c0ab7d3eae085da3849554994ef"
+  },
+  {
+    "path": "CNAME",
+    "mode": "100644",
+    "size": 20,
+    "sha": "0392829f3b32ed9f6797309377a2903718acc388"
+  },
+  {
+    "path": "README.md",
+    "mode": "100644",
+    "size": 1651,
+    "sha": "4bab81c626b5d5fab62da94d929e74f7d6e12d84"
+  },
+  {
+    "path": "SEO-PTBR.md",
+    "mode": "100644",
+    "size": 6219,
+    "sha": "902486a82e0c79554d24d11395db1b841e5024da"
+  },
+  {
+    "path": "assets/aesthetic-engine.js",
+    "mode": "100644",
+    "size": 61481,
+    "sha": "5f113b630d69a6d55533911745c16ecd6225d9bc"
+  },
+  {
+    "path": "assets/font-converter.js",
+    "mode": "100644",
+    "size": 402776,
+    "sha": "61d28c2a2501cf6957f157ae3c1076f1d1e99df3"
+  },
+  {
+    "path": "assets/generator-engine.js",
+    "mode": "100644",
+    "size": 256882,
+    "sha": "2905bebd9b804c4e7791bb65e9a72a742d5a9fcc"
+  },
+  {
+    "path": "assets/jszip-3.10.1.js",
+    "mode": "100644",
+    "size": 97630,
+    "sha": "0b78ca11810256105bf8f9b22d43d95c1b46079f"
+  },
+  {
+    "path": "assets/letras-diferentes-logo.webp",
+    "mode": "100644",
+    "size": 14716,
+    "sha": "95f89772a4c75cd5992024d07b0165577feaf5cc"
+  },
+  {
+    "path": "assets/locale-library-nav.css",
+    "mode": "100644",
+    "size": 2252,
+    "sha": "0bdcc0a04ad58cc3160781d0a62f70c9c5fe646b"
+  },
+  {
+    "path": "assets/localizacao-esmx.js",
+    "mode": "100644",
+    "size": 23255,
+    "sha": "af093dceecc614d8f2ae53dd550e66c9273c48d0"
+  },
+  {
+    "path": "assets/text-writer.js",
+    "mode": "100644",
+    "size": 363076,
+    "sha": "476c0ff3e12f89ae4d4b18a394122a1411af2408"
+  },
+  {
+    "path": "data/tool-locales.json",
+    "mode": "100644",
+    "size": 393,
+    "sha": "45bec1dc7803cf78a96651019841f080a6afa240"
+  },
+  {
+    "path": "data/unicode-library-96.lock.json",
+    "mode": "100644",
+    "size": 20139,
+    "sha": "694289a5cd738eb741f08e11b37cd9cccfc002ef"
+  },
+  {
+    "path": "docs/DOMAIN_MIGRATION.md",
+    "mode": "100644",
+    "size": 1753,
+    "sha": "c2403e69ba174032c356cde4fc5b185343cb5efd"
+  },
+  {
+    "path": "docs/LIBRARY_EDITORIAL_POLICY.md",
+    "mode": "100644",
+    "size": 2662,
+    "sha": "fb6ee7c08468ac1f207badf7196f50d32bb1a8ef"
+  },
+  {
+    "path": "docs/TOOL_LOCALE_PUBLISH_POLICY.md",
+    "mode": "100644",
+    "size": 3019,
+    "sha": "9f6d26cc77d47dfdace0ea49649859e5e6984790"
+  },
+  {
+    "path": "docs/UNICODE_LIBRARY_LINK_POLICY.md",
+    "mode": "100644",
+    "size": 4144,
+    "sha": "e7ceb33dee770be395d57300ce8820e49a873b10"
+  },
+  {
+    "path": "favicon.svg",
+    "mode": "100644",
+    "size": 257,
+    "sha": "1cc775656985e95fb59079e16cb980a06b8caa01"
+  },
+  {
+    "path": "index.html",
+    "mode": "100644",
+    "size": 455595,
+    "sha": "655e019ccad6c13ec33f2c9d8913ffc8d0dd24fa"
+  },
+  {
+    "path": "localizacao-ptbr.js",
+    "mode": "100644",
+    "size": 7804,
+    "sha": "6dba618a4ccb1c53230ab928bb6a3594028e4274"
+  },
+  {
+    "path": "mx/index.html",
+    "mode": "100644",
+    "size": 442898,
+    "sha": "2ba6db98464d4eb0f9281d07ff29cf52a96ec142"
+  },
+  {
+    "path": "privacidade/index.html",
+    "mode": "100644",
+    "size": 4737,
+    "sha": "f4fb35fc84670baa98078841634082ed39a1b459"
+  },
+  {
+    "path": "robots.txt",
+    "mode": "100644",
+    "size": 73,
+    "sha": "1e7ac17942ebe53c97caa95a9b40efa851aee327"
+  },
+  {
+    "path": "scripts/check-domain-migration.mjs",
+    "mode": "100644",
+    "size": 4269,
+    "sha": "a4d5a0fc9507dd991266fe5226bf791c0e58cfef"
+  },
+  {
+    "path": "scripts/check-unicode-library-links.mjs",
+    "mode": "100644",
+    "size": 6866,
+    "sha": "bd1008e4d7f3e258e61e1505deeda9bfea3707d1"
+  },
+  {
+    "path": "scripts/test-library-quality.mjs",
+    "mode": "100644",
+    "size": 4835,
+    "sha": "2d10498ef18154ccab7121024e4df5c7de56292a"
+  },
+  {
+    "path": "scripts/test-tool-locales.mjs",
+    "mode": "100644",
+    "size": 5135,
+    "sha": "cb087c83f863a89506b6fd18abe6362ca4ffa9b4"
+  },
+  {
+    "path": "scripts/test-unicode-batch10.mjs",
+    "mode": "100644",
+    "size": 5340,
+    "sha": "22f72b0631d36222df869e2970a813582a0cdceb"
+  },
+  {
+    "path": "scripts/test-unicode-batch11.mjs",
+    "mode": "100644",
+    "size": 5612,
+    "sha": "0cfe977ac7f71cf451f5362079c559e8ae4b0fe1"
+  },
+  {
+    "path": "scripts/test-unicode-batch12.mjs",
+    "mode": "100644",
+    "size": 5954,
+    "sha": "015629af7809aa738eb1a5e8bc4e1c8099b23db3"
+  },
+  {
+    "path": "scripts/test-unicode-batch13.mjs",
+    "mode": "100644",
+    "size": 6004,
+    "sha": "04a9242d076e4e8386aa472ba2988a4a8c7cc985"
+  },
+  {
+    "path": "scripts/test-unicode-batch14.mjs",
+    "mode": "100644",
+    "size": 6351,
+    "sha": "41805b21bd8ca133878d8a14d640742b3c0e383a"
+  },
+  {
+    "path": "scripts/test-unicode-batch3.mjs",
+    "mode": "100644",
+    "size": 4313,
+    "sha": "f773cd5e6275542186af4f542d4aa12ed66b2105"
+  },
+  {
+    "path": "scripts/test-unicode-batch4.mjs",
+    "mode": "100644",
+    "size": 4809,
+    "sha": "139feba2155366844a48c79c78e2c6ca258d234d"
+  },
+  {
+    "path": "scripts/test-unicode-batch5.mjs",
+    "mode": "100644",
+    "size": 4939,
+    "sha": "8b36b829f8307cb84475b16b77f610843478045f"
+  },
+  {
+    "path": "scripts/test-unicode-batch6.mjs",
+    "mode": "100644",
+    "size": 4130,
+    "sha": "d04016d303f092f149b17354fb521915191f3a5b"
+  },
+  {
+    "path": "scripts/test-unicode-batch7.mjs",
+    "mode": "100644",
+    "size": 4665,
+    "sha": "854aba936cfd9041a2ebc2fbcf36d0e845dc60ee"
+  },
+  {
+    "path": "scripts/test-unicode-batch8.mjs",
+    "mode": "100644",
+    "size": 4843,
+    "sha": "f6ae8aaa08df82b70e5f24ac0b63ce7ecad07197"
+  },
+  {
+    "path": "scripts/test-unicode-batch9.mjs",
+    "mode": "100644",
+    "size": 4445,
+    "sha": "75edbbad8f1e2886bdcc4ce7ef38a6e5dc3f443c"
+  },
+  {
+    "path": "scripts/test-unicode-library-links.mjs",
+    "mode": "100644",
+    "size": 2707,
+    "sha": "0915bca181d928158c6ccb765e99aa871568e268"
+  },
+  {
+    "path": "scripts/test-unicode-reader-library.mjs",
+    "mode": "100644",
+    "size": 2917,
+    "sha": "ea78a6bab122bae544e3e07de6372e02fde50f6c"
+  },
+  {
+    "path": "sitemap.xml",
+    "mode": "100644",
+    "size": 11409,
+    "sha": "4684476a815dff9ec1bae8e7efdc91dd4942e2d8"
+  },
+  {
+    "path": "sobre/index.html",
+    "mode": "100644",
+    "size": 4820,
+    "sha": "17228709dfa714dffc85bad82a31c485d43d5f57"
+  },
+  {
+    "path": "tests/locale-navigation-smoke.mjs",
+    "mode": "100644",
+    "size": 5126,
+    "sha": "28f5620d9561e6023cd48b95db5f05dd35f623fa"
+  },
+  {
+    "path": "tests/mx-seo-smoke.mjs",
+    "mode": "100644",
+    "size": 3731,
+    "sha": "6c92f62dacda9c90e78a25d400a8b71eac088f99"
+  },
+  {
+    "path": "tests/seo-smoke.mjs",
+    "mode": "100644",
+    "size": 3943,
+    "sha": "13674702ddc4a5acec82aeb79d29eddb9192fd17"
+  },
+  {
+    "path": "tests/us-library-smoke.mjs",
+    "mode": "100644",
+    "size": 3988,
+    "sha": "d22afb4692cad791c49d3f03126d3089dfacfc45"
+  },
+  {
+    "path": "tests/us-seo-smoke.mjs",
+    "mode": "100644",
+    "size": 4237,
+    "sha": "0f8af60c6daf07bf6f4489fb0e42ad5510aca956"
+  },
+  {
+    "path": "us/accent-insensitive-text-search/index.html",
+    "mode": "100644",
+    "size": 15662,
+    "sha": "a97517d90194e06fd35ba8fa0a770ac9f177a3ab"
+  },
+  {
+    "path": "us/accessible-alternatives-decorative-text/index.html",
+    "mode": "100644",
+    "size": 16863,
+    "sha": "ae4da0de1a243a39b4df9e7f09e7108009f0b45c"
+  },
+  {
+    "path": "us/bcp47-language-tags-unicode/index.html",
+    "mode": "100644",
+    "size": 13422,
+    "sha": "5f5a4da84fda626ed81c7ef4da7984636f4c5647"
+  },
+  {
+    "path": "us/bidirectional-text-accessibility/index.html",
+    "mode": "100644",
+    "size": 15257,
+    "sha": "427697f76a710ddc60a66d179e8521729970b3c8"
+  },
+  {
+    "path": "us/bold-italic-script-unicode-letters/index.html",
+    "mode": "100644",
+    "size": 19855,
+    "sha": "4def67ae4d697391797c983506cce501d347f85e"
+  },
+  {
+    "path": "us/byte-order-marks-endianness/index.html",
+    "mode": "100644",
+    "size": 16007,
+    "sha": "800d87cb0d2172ea424460cd5560a6762c7c7edb"
+  },
+  {
+    "path": "us/canonical-combining-class-reordering/index.html",
+    "mode": "100644",
+    "size": 14684,
+    "sha": "db74a51dd1416708a419034fa190bccc928e9454"
+  },
+  {
+    "path": "us/canonical-equivalence-text-matching/index.html",
+    "mode": "100644",
+    "size": 15333,
+    "sha": "4978cef609306ae2711bf5c4f100b96d8e1b9331"
+  },
+  {
+    "path": "us/circled-enclosed-alphanumerics/index.html",
+    "mode": "100644",
+    "size": 18587,
+    "sha": "62ff0547a35cc33219ee886cf8e93526a4995b2a"
+  },
+  {
+    "path": "us/clipboard-text-plain-vs-text-html/index.html",
+    "mode": "100644",
+    "size": 13379,
+    "sha": "52e9661087ebe1ead8f7ae7ab8daeb5e1eabbdeb"
+  },
+  {
+    "path": "us/combining-mark-placement-fonts/index.html",
+    "mode": "100644",
+    "size": 13234,
+    "sha": "ad3815d3dc56a3c06bee46b1311b7f94318e5cdf"
+  },
+  {
+    "path": "us/combining-marks-diacritics/index.html",
+    "mode": "100644",
+    "size": 19647,
+    "sha": "30a37d61a1ecf984383cc33190949a0b1147f39a"
+  },
+  {
+    "path": "us/contenteditable-unicode-text/index.html",
+    "mode": "100644",
+    "size": 15709,
+    "sha": "0861e6a969049a19f33a12dc4c39b691ae2b0d16"
+  },
+  {
+    "path": "us/cross-platform-text-rendering/index.html",
+    "mode": "100644",
+    "size": 15001,
+    "sha": "e662960071508117f81780cac0148bd3f6948b33"
+  },
+  {
+    "path": "us/cursor-movement-complex-text/index.html",
+    "mode": "100644",
+    "size": 17968,
+    "sha": "ade0e88d3c034c6eb85004b906365753f17f48e0"
+  },
+  {
+    "path": "us/dead-keys-combining-character-input/index.html",
+    "mode": "100644",
+    "size": 16045,
+    "sha": "439701abe3ff267904f1a4fb4f8ab4b30e861f25"
+  },
+  {
+    "path": "us/decorative-unicode-text-compatibility/index.html",
+    "mode": "100644",
+    "size": 16557,
+    "sha": "bb2f9637c2aa714d672c6a87329e5ef2d462c384"
+  },
+  {
+    "path": "us/default-ignorable-code-points/index.html",
+    "mode": "100644",
+    "size": 19828,
+    "sha": "0e33661ed1916582bab39497c295943f51de08ad"
+  },
+  {
+    "path": "us/deleting-grapheme-clusters/index.html",
+    "mode": "100644",
+    "size": 15970,
+    "sha": "5b864f1c7a72b6f9ffea07eeef9a919510f46f19"
+  },
+  {
+    "path": "us/displaying-untrusted-unicode-safely/index.html",
+    "mode": "100644",
+    "size": 16578,
+    "sha": "a535b566ad59db53139de24eab0ef73a7840e148"
+  },
+  {
+    "path": "us/double-struck-fraktur-characters/index.html",
+    "mode": "100644",
+    "size": 19218,
+    "sha": "8065440d8cf19bdc63823c6cca43a9cab22d0619"
+  },
+  {
+    "path": "us/emoji-names-assistive-technology/index.html",
+    "mode": "100644",
+    "size": 15853,
+    "sha": "bab68e7cc5ffaed7d8b8a38e533c8d6c9825059c"
+  },
+  {
+    "path": "us/emoji-rendering-compatibility/index.html",
+    "mode": "100644",
+    "size": 14461,
+    "sha": "691b8243ec43ee6b94a588a084f689e8a00297a0"
+  },
+  {
+    "path": "us/emoji-skin-tone-modifiers/index.html",
+    "mode": "100644",
+    "size": 14834,
+    "sha": "3075531557af4cd1899f8be7e600d7b2cda09002"
+  },
+  {
+    "path": "us/emoji-variation-selectors/index.html",
+    "mode": "100644",
+    "size": 14752,
+    "sha": "56ae372f979bda57ee28705121e009cb3bbde7c5"
+  },
+  {
+    "path": "us/emoji-vs-text-presentation/index.html",
+    "mode": "100644",
+    "size": 15162,
+    "sha": "49566017660629441a1e0a9dbc3355689dd379be"
+  },
+  {
+    "path": "us/emoji-zwj-sequences/index.html",
+    "mode": "100644",
+    "size": 15109,
+    "sha": "f88b28b0ccd03b94f62a2fffe839bde18512fbd0"
+  },
+  {
+    "path": "us/extended-grapheme-cluster-boundaries/index.html",
+    "mode": "100644",
+    "size": 17399,
+    "sha": "cb9673a23a2a83c538643d403d17a571fe839dcb"
+  },
+  {
+    "path": "us/font-coverage-unicode-support/index.html",
+    "mode": "100644",
+    "size": 15472,
+    "sha": "248d153e9ec095fb303bbd893c8706783d088681"
+  },
+  {
+    "path": "us/font-fallback-mechanisms/index.html",
+    "mode": "100644",
+    "size": 15919,
+    "sha": "7dd38c7c5e01f76dd78f8fef730debc35158c92f"
+  },
+  {
+    "path": "us/font-metrics-line-height/index.html",
+    "mode": "100644",
+    "size": 13350,
+    "sha": "740ea38ddd9595aaeda44d7d027f37ab043c41f7"
+  },
+  {
+    "path": "us/fullwidth-small-form-variants/index.html",
+    "mode": "100644",
+    "size": 19729,
+    "sha": "fc8cc352c467414a421e42058656b27f33b23bce"
+  },
+  {
+    "path": "us/grapheme-clusters-user-perceived-characters/index.html",
+    "mode": "100644",
+    "size": 19476,
+    "sha": "8665682e303b2ce9793c1c1e9cfce1ccd3649a56"
+  },
+  {
+    "path": "us/harfbuzz-text-shaping/index.html",
+    "mode": "100644",
+    "size": 15606,
+    "sha": "7e5b9e7c37c4412a48f67186652f0102d5fadeae"
+  },
+  {
+    "path": "us/html-entities-vs-unicode-characters/index.html",
+    "mode": "100644",
+    "size": 15408,
+    "sha": "094850a5fcc0602eeac9675672214ae1781a9834"
+  },
+  {
+    "path": "us/icu-unicode-text-apis/index.html",
+    "mode": "100644",
+    "size": 13370,
+    "sha": "d4a0aa04103377f546d435ae28fa17f857d8bd6f"
+  },
+  {
+    "path": "us/idna-internationalized-domain-names/index.html",
+    "mode": "100644",
+    "size": 15773,
+    "sha": "63794f1a8116d3f511523664ca6412112341f25e"
+  },
+  {
+    "path": "us/ime-composition-events/index.html",
+    "mode": "100644",
+    "size": 13696,
+    "sha": "acc48bec6731273cbf6f07f36d1af23357202895"
+  },
+  {
+    "path": "us/index.html",
+    "mode": "100644",
+    "size": 451068,
+    "sha": "e835ebcf0640359a9c44465702af85bd88e9f671"
+  },
+  {
+    "path": "us/invisible-character-spoofing/index.html",
+    "mode": "100644",
+    "size": 13403,
+    "sha": "0f1a5d13c9f42241c968729e43a527ea21283073"
+  },
+  {
+    "path": "us/invisible-characters-text-editors/index.html",
+    "mode": "100644",
+    "size": 14343,
+    "sha": "9e0341bb2099e2e58725b8f43ef1e7272c88c5e8"
+  },
+  {
+    "path": "us/javascript-intl-segmenter/index.html",
+    "mode": "100644",
+    "size": 15074,
+    "sha": "b511449ba75e6f86154e995ed1ce1d8a7b5a1b91"
+  },
+  {
+    "path": "us/javascript-strings-code-points/index.html",
+    "mode": "100644",
+    "size": 15300,
+    "sha": "f4f6eef0f2e0951c1353a1eb6255e32fb7d93878"
+  },
+  {
+    "path": "us/library/article.css",
+    "mode": "100644",
+    "size": 4511,
+    "sha": "c435750a6f3ddb0b94dac7964a70f15b36c040da"
+  },
+  {
+    "path": "us/library/index.html",
+    "mode": "100644",
+    "size": 38461,
+    "sha": "fd111e462b3b6e06cbf0a47b3a0f9a0bf004b57a"
+  },
+  {
+    "path": "us/library/inspector.css",
+    "mode": "100644",
+    "size": 2200,
+    "sha": "a881969fcb9d1b29a682e92688a088b47034f531"
+  },
+  {
+    "path": "us/library/inspector.js",
+    "mode": "100644",
+    "size": 2248,
+    "sha": "c4c10d2cc3118c470246ac9f7430ca1f231b086f"
+  },
+  {
+    "path": "us/ligatures-opentype-features/index.html",
+    "mode": "100644",
+    "size": 15521,
+    "sha": "74fe37837f2bc65f09c0eab397349cc79a7d6eee"
+  },
+  {
+    "path": "us/locale-sensitive-case-mapping/index.html",
+    "mode": "100644",
+    "size": 15884,
+    "sha": "578233993cb2f23759c2b60acc39efcb7f34a3be"
+  },
+  {
+    "path": "us/malformed-unicode-encoding-sequences/index.html",
+    "mode": "100644",
+    "size": 15242,
+    "sha": "72a424bb03ae2c5a7e5cb1d9bbcd747fa5f79735"
+  },
+  {
+    "path": "us/markdown-escaping-special-characters/index.html",
+    "mode": "100644",
+    "size": 15214,
+    "sha": "562fb65764496b68553b30d91007beb144defce8"
+  },
+  {
+    "path": "us/mathematical-alphanumeric-symbols/index.html",
+    "mode": "100644",
+    "size": 20827,
+    "sha": "c94ff9c28fea52b435a609d87807c75366606962"
+  },
+  {
+    "path": "us/missing-glyphs-tofu-boxes/index.html",
+    "mode": "100644",
+    "size": 18231,
+    "sha": "d4ef8f1a91011e021f34580602ffc0f05a20d99f"
+  },
+  {
+    "path": "us/mixed-script-identifier-detection/index.html",
+    "mode": "100644",
+    "size": 13690,
+    "sha": "49538c382520d44fc5066355a4c44dc67ba451b8"
+  },
+  {
+    "path": "us/mixed-script-text-processing/index.html",
+    "mode": "100644",
+    "size": 15188,
+    "sha": "48879470dcf7633043b6f072c355772c9887babf"
+  },
+  {
+    "path": "us/mojibake-causes-diagnosis/index.html",
+    "mode": "100644",
+    "size": 15439,
+    "sha": "0d1fe1a25cb3cf0ccf78ecffea6c14ab73041128"
+  },
+  {
+    "path": "us/normalization-styled-unicode-text/index.html",
+    "mode": "100644",
+    "size": 14135,
+    "sha": "e2861ea843af79fc40782bdd55544aa775239f3d"
+  },
+  {
+    "path": "us/python-unicodedata/index.html",
+    "mode": "100644",
+    "size": 13717,
+    "sha": "5396c8335648b44fa1831f12a9677b8073cf392d"
+  },
+  {
+    "path": "us/regional-indicator-flag-sequences/index.html",
+    "mode": "100644",
+    "size": 15380,
+    "sha": "8c11ad48e657c1a13c865e2b279784c8492e8f46"
+  },
+  {
+    "path": "us/rich-text-plain-text-conversion/index.html",
+    "mode": "100644",
+    "size": 16069,
+    "sha": "8044753364f0ef55d55aea53144c41b816bd8266"
+  },
+  {
+    "path": "us/right-to-left-text-web-interfaces/index.html",
+    "mode": "100644",
+    "size": 13444,
+    "sha": "07b6f6d12a5975309c67365e878e9e9a793aa605"
+  },
+  {
+    "path": "us/round-trip-text-encoding/index.html",
+    "mode": "100644",
+    "size": 17265,
+    "sha": "5b5c06dc7a5954c442c6d4324a8c0d86de5b2cc6"
+  },
+  {
+    "path": "us/screen-readers-styled-unicode/index.html",
+    "mode": "100644",
+    "size": 16711,
+    "sha": "92e9e1915901846caf5c22f2af6c4dc16b1c8872"
+  },
+  {
+    "path": "us/string-length-bytes-units-codepoints-graphemes/index.html",
+    "mode": "100644",
+    "size": 16615,
+    "sha": "d12a1df5c87cfa23887f2afff8383b0b551640b8"
+  },
+  {
+    "path": "us/styled-unicode-text-vs-fonts/index.html",
+    "mode": "100644",
+    "size": 21128,
+    "sha": "6ac4ff25370a8533d7fd7d5116564257f175bee3"
+  },
+  {
+    "path": "us/superscript-subscript-unicode-limits/index.html",
+    "mode": "100644",
+    "size": 21162,
+    "sha": "86da19ddd4200164b9b2868874a8b649f2e30884"
+  },
+  {
+    "path": "us/text-interoperability-test-checklist/index.html",
+    "mode": "100644",
+    "size": 15331,
+    "sha": "7039358b1379385701454fa54a73fe1c9be39e9e"
+  },
+  {
+    "path": "us/text-selection-grapheme-clusters/index.html",
+    "mode": "100644",
+    "size": 14779,
+    "sha": "f9b34d0c09143fc063dd70f24d13e79161f6f04f"
+  },
+  {
+    "path": "us/text-shaping-vs-glyph-rendering/index.html",
+    "mode": "100644",
+    "size": 15765,
+    "sha": "11725aaa35979051a04edffbbf23ef2e8555e159"
+  },
+  {
+    "path": "us/transliteration-vs-script-conversion/index.html",
+    "mode": "100644",
+    "size": 15807,
+    "sha": "5e97f559f6ebd8166575dceb5c761eabef43a2b9"
+  },
+  {
+    "path": "us/unicode-aware-regex-case-matching/index.html",
+    "mode": "100644",
+    "size": 16103,
+    "sha": "60fc952febcde45958f742819aeff5c51c8bea8a"
+  },
+  {
+    "path": "us/unicode-bidirectional-algorithm/index.html",
+    "mode": "100644",
+    "size": 13620,
+    "sha": "2760ca303c73f7720917b160a7b570517919ff4f"
+  },
+  {
+    "path": "us/unicode-case-folding/index.html",
+    "mode": "100644",
+    "size": 13886,
+    "sha": "648db3046a835e63c623e003754e61bad300343d"
+  },
+  {
+    "path": "us/unicode-code-points-characters-glyphs/index.html",
+    "mode": "100644",
+    "size": 17609,
+    "sha": "b65c46a5d6c357130c82a7fd087bf96ee2e6ac8c"
+  },
+  {
+    "path": "us/unicode-collation-algorithm/index.html",
+    "mode": "100644",
+    "size": 15498,
+    "sha": "e11d17f434542741d2ec68a439e47ad72e57394b"
+  },
+  {
+    "path": "us/unicode-confusables-lookalikes/index.html",
+    "mode": "100644",
+    "size": 14229,
+    "sha": "9e6a36ccb03bac2594d2e6f8c7fda68df7ab33ac"
+  },
+  {
+    "path": "us/unicode-copy-paste-round-trips/index.html",
+    "mode": "100644",
+    "size": 13325,
+    "sha": "e877b7cdd9c28c804d3453cf2a0702d569e3e259"
+  },
+  {
+    "path": "us/unicode-escapes-json-javascript/index.html",
+    "mode": "100644",
+    "size": 15361,
+    "sha": "e305ea63413cee2de0ca9d82d015bf64310eb75d"
+  },
+  {
+    "path": "us/unicode-general-categories/index.html",
+    "mode": "100644",
+    "size": 19414,
+    "sha": "87bf97679ed4237dc6668d754c8fffdd943052bb"
+  },
+  {
+    "path": "us/unicode-homograph-attacks/index.html",
+    "mode": "100644",
+    "size": 13803,
+    "sha": "e8a1c77811e5a248c5a5d927a7775569d6a0081a"
+  },
+  {
+    "path": "us/unicode-identifier-security-profiles/index.html",
+    "mode": "100644",
+    "size": 16942,
+    "sha": "da2ecdf61b7ff53d24034a1c357126aa817ef0b3"
+  },
+  {
+    "path": "us/unicode-input-validation/index.html",
+    "mode": "100644",
+    "size": 13766,
+    "sha": "a1e01c197a3903e4a2a918513ed3da9aa5e30427"
+  },
+  {
+    "path": "us/unicode-line-breaking-scripts/index.html",
+    "mode": "100644",
+    "size": 15781,
+    "sha": "cd119fc8352e4ba56e8260dad5e554dd64f709fa"
+  },
+  {
+    "path": "us/unicode-normalization-data-consistency/index.html",
+    "mode": "100644",
+    "size": 16455,
+    "sha": "993b677fb5eb9672e11f8da897cf16f0cc989da5"
+  },
+  {
+    "path": "us/unicode-normalization-nfc-nfd/index.html",
+    "mode": "100644",
+    "size": 17781,
+    "sha": "591fd00dc136d78ccc6de40a20bf72238c3b6a63"
+  },
+  {
+    "path": "us/unicode-normalization-nfkc-nfkd/index.html",
+    "mode": "100644",
+    "size": 13844,
+    "sha": "8e748a4cda748746f9c9bd2cd1d463a0e8f66e56"
+  },
+  {
+    "path": "us/unicode-property-escapes-regex/index.html",
+    "mode": "100644",
+    "size": 15590,
+    "sha": "8d2c36467eed059e5a0365b2a515f41e411a80e4"
+  },
+  {
+    "path": "us/unicode-range-font-subsetting/index.html",
+    "mode": "100644",
+    "size": 15128,
+    "sha": "4b19c05680892a8a270ec27b92ca3cd175ad3483"
+  },
+  {
+    "path": "us/unicode-regression-test-cases/index.html",
+    "mode": "100644",
+    "size": 13971,
+    "sha": "f053f439d7e173579bfeed85ca9d85b7fad32cc9"
+  },
+  {
+    "path": "us/unicode-safe-string-truncation/index.html",
+    "mode": "100644",
+    "size": 13486,
+    "sha": "b4b19ce35e464acd77444208342dd5b15fb4db76"
+  },
+  {
+    "path": "us/unicode-scalar-values-surrogates/index.html",
+    "mode": "100644",
+    "size": 18213,
+    "sha": "3b1e6fb2f576509400e262af5b02ebcfbc83dba6"
+  },
+  {
+    "path": "us/unicode-script-properties/index.html",
+    "mode": "100644",
+    "size": 18449,
+    "sha": "aa24411b0365690944d43fbc42f9b70b94ac3f80"
+  },
+  {
+    "path": "us/unicode-sentence-boundary-rules/index.html",
+    "mode": "100644",
+    "size": 16431,
+    "sha": "8217bb7113a1b92ebf652f45ba1dde15b9e02720"
+  },
+  {
+    "path": "us/unicode-text-spreadsheet-import-export/index.html",
+    "mode": "100644",
+    "size": 14209,
+    "sha": "1dcedbad089aad71fbdc5ead4c7d73e2d1081d09"
+  },
+  {
+    "path": "us/unicode-versioning-character-stability/index.html",
+    "mode": "100644",
+    "size": 19569,
+    "sha": "f4b9128b4f5a56d1f8cc0b97ca1e54e0176b3a57"
+  },
+  {
+    "path": "us/unicode-word-boundary-rules/index.html",
+    "mode": "100644",
+    "size": 16304,
+    "sha": "2e941d16ca88a89d3521ef1e619e2c719491712e"
+  },
+  {
+    "path": "us/utf16-surrogate-pairs/index.html",
+    "mode": "100644",
+    "size": 15395,
+    "sha": "8c48f7cfbc9fce8a3b65fa51ce1c5e3fcb5569bd"
+  },
+  {
+    "path": "us/utf32-scalar-value-storage/index.html",
+    "mode": "100644",
+    "size": 15245,
+    "sha": "31488ce05c905addae4322c1f398225ec95665b0"
+  },
+  {
+    "path": "us/utf8-byte-sequences/index.html",
+    "mode": "100644",
+    "size": 16139,
+    "sha": "58d39b77f386b1bf8ed8b084883126f48c35d3ac"
+  },
+  {
+    "path": "us/vertical-writing-systems-web/index.html",
+    "mode": "100644",
+    "size": 15652,
+    "sha": "e44a3c9daa7fa021f1e7862aadf60bddd4705257"
+  },
+  {
+    "path": "us/visual-vs-accessible-text-meaning/index.html",
+    "mode": "100644",
+    "size": 15497,
+    "sha": "6cf0bbf7243f57e5daa2507dcdb08554563204f6"
+  }
+]

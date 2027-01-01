@@ -1,0 +1,22 @@
+{
+  "product": "Letras Diferentes",
+  "official_site": "https://letrasdiferentes.co/",
+  "repository": "https://github.com/LetrasDiferentess/letrasdiferentess.github.io",
+  "repository_full_name": "LetrasDiferentess/letrasdiferentess.github.io",
+  "recorded_branch": "main",
+  "frozen_commit": "6a79cdf48b20696e643145ddefebfd10b28360de",
+  "git_tree": "fa0959fc25baebd0e9cfb269d00f54e171d3afbd",
+  "commit_time_utc": "2027-01-01T02:30:35Z",
+  "commit_time_vietnam": "2027-01-01T09:30:35+07:00",
+  "commit_message": "Link official Letras Diferentes LinkedIn Page",
+  "commit_url": "https://github.com/LetrasDiferentess/letrasdiferentess.github.io/commit/6a79cdf48b20696e643145ddefebfd10b28360de",
+  "official_archive_url": "https://github.com/LetrasDiferentess/letrasdiferentess.github.io/archive/6a79cdf48b20696e643145ddefebfd10b28360de.zip",
+  "source_zip": "SOURCE_CODE_6a79cdf48b20696e643145ddefebfd10b28360de.zip",
+  "tracked_git_blobs": 160,
+  "tracked_uncompressed_bytes": 4348283,
+  "verified_git_blob_sha_count": 160,
+  "manifest": "GIT_TREE_MANIFEST.json",
+  "website_baseline_tests": {"passed": 90, "failed": 0, "library_link_audit": "PASS"},
+  "scope": "Tracked public repository snapshot; no Git history, remote settings, untracked files, account credentials or Android implementation.",
+  "remote_repository_modified": false
+}

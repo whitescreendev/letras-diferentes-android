@@ -1,0 +1,23 @@
+✔ Unicode clipboard adapter preserves exact text (3.776783ms)
+✔ chunked file export preserves all bytes across multiple chunks (49.500311ms)
+✔ file export rejects unsupported extension and does not start native save (1.227941ms)
+✔ multiple real files stage and share using native token list (1.501586ms)
+✔ text share keeps original text and URL, no auto-post (0.959486ms)
+✔ native cancellation on failed chunk leaves no staged file (1.337814ms)
+✔ speech result appends text and triggers original editor input handler (0.841462ms)
+✔ no open overlay returns false so native back can navigate (0.877024ms)
+✔ all 15 reused files match the frozen Git blobs; HTML only contains documented app-specific edits (35.786003ms)
+✔ both original symbol tables contain the same 3418 distinct entries (71.981021ms)
+✔ market enhancement retains 300 core mappings and 316 Brazilian quick/bio/writer styles (76.257396ms)
+✔ all three source locales keep their actual mapping sizes and four market scopes (61.217589ms)
+✔ Portuguese sample output preserves canonical accent information in the original market engine (47.595824ms)
+✔ all three bundled locale pages expose four original tabs and required adapter script (17.851791ms)
+✔ APK source has no storage, microphone, location or advertising identifier permissions (0.622288ms)
+ℹ tests 15
+ℹ suites 0
+ℹ pass 15
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 422.604154
