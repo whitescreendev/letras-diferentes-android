@@ -176,6 +176,8 @@ public class NativeSmokeTest {
             eval("LDNative.cancelFile("+JSONObject.quote(token)+");true");
             System.out.println("PASS JS-to-native staging and content provider");
             // Exercise actual Android file chooser with a trusted touch.
+            eval("document.getElementById('tw-more-panel').hasAttribute('hidden') && document.getElementById('tw-btn-more').click();true");
+            awaitTrue("!document.getElementById('tw-more-panel').hasAttribute('hidden')");
             eval("document.getElementById('tw-upload-panel').style.display==='none' && document.getElementById('tw-btn-upload').click();true");
             awaitTrue("!!document.getElementById('tw-upload-area').getBoundingClientRect().height");
             screenshot("before-picker");
