@@ -7,3 +7,8 @@ local.properties
 *.apk
 *.aab
 build-output/
+app/src/main/assets/assets/fonts/*/font.ttf
+app/src/main/assets/assets/fonts/*/LICENSE.txt
+node_modules/
+qa/screenshots/
+qa/emulator-results/

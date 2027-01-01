@@ -50,10 +50,20 @@ test('all three bundled locale pages expose four original tabs and required adap
    for(const engine of ['font-converter.js','generator-engine.js','aesthetic-engine.js','text-writer.js','jszip-3.10.1.js'])assert.ok(html.includes('/assets/'+engine),file+':'+engine);
  }
 });
-test('APK source has no storage, microphone, location or advertising identifier permissions',()=>{
+test('APK source explicitly removes direct internet and requests no storage, microphone, location or advertising identifier permissions',()=>{
  const m=fs.readFileSync(path.join(base,'app/src/main/AndroidManifest.xml'),'utf8');
- assert.match(m,/android.permission.INTERNET/);
+ assert.match(m,/android:name="android.permission.INTERNET" tools:node="remove"/);
  assert.doesNotMatch(m,/android.permission.(RECORD_AUDIO|READ_EXTERNAL_STORAGE|WRITE_EXTERNAL_STORAGE|MANAGE_EXTERNAL_STORAGE|ACCESS_FINE_LOCATION|CAMERA|AD_ID)/);
  assert.match(m,/android:exported="false"/);
  assert.match(m,/android:allowBackup="false"/);
+});
+
+test('nine existing handwritten fonts are pinned and routed locally without editing the frozen HTML',()=>{
+ const c=JSON.parse(fs.readFileSync(path.join(base,'scripts/handwriting-fonts.json'),'utf8'));
+ assert.equal(c.families.length,9);
+ const css=fs.readFileSync(path.join(assetDir,'assets/handwriting-fonts.css'),'utf8');
+ const java=fs.readFileSync(path.join(base,'app/src/main/java/co/letrasdiferentes/android/MainActivity.java'),'utf8');
+ for(const f of c.families){assert.ok(css.includes('font-family: "'+f.family+'"'));assert.ok(css.includes('/assets/fonts/'+f.folder+'/font.ttf'));assert.match(f.font.sha,/^[a-f0-9]{40}$/);assert.match(f.licenseFile.sha,/^[a-f0-9]{40}$/);}
+ assert.ok(java.includes('.replace(FONT_CSS, "/assets/handwriting-fonts.css")'));
+ assert.doesNotMatch(java,/return null;\s*\/\/.*Google Fonts/);
 });

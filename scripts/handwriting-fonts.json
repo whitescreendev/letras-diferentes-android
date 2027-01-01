@@ -1,0 +1,168 @@
+{
+  "upstream": "https://github.com/google/fonts",
+  "commit": "d50d12f162efc7bde4ce60f64b03949c56c9f317",
+  "families": [
+    {
+      "folder": "allura",
+      "family": "Allura",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "Allura-Regular.ttf",
+        "path": "ofl/allura/Allura-Regular.ttf",
+        "sha": "dd197a26fb5d836bedb73aead3c6fc6f4c9ca864",
+        "size": 246632
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/allura/OFL.txt",
+        "sha": "e5f81cefd10af098bb6739e165d30a4a85455629",
+        "size": 4478
+      }
+    },
+    {
+      "folder": "caveat",
+      "family": "Caveat",
+      "weight": "400 700",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "Caveat[wght].ttf",
+        "path": "ofl/caveat/Caveat[wght].ttf",
+        "sha": "f84acf2ce2d1b3329b194749530dbaec047e6df6",
+        "size": 403648
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/caveat/OFL.txt",
+        "sha": "6e5220c9576d98dfc684e550ddf0d87f68b3edc5",
+        "size": 4385
+      }
+    },
+    {
+      "folder": "caveatbrush",
+      "family": "Caveat Brush",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "CaveatBrush-Regular.ttf",
+        "path": "ofl/caveatbrush/CaveatBrush-Regular.ttf",
+        "sha": "fa60b5653e7607d77a16896a41bac5dba0573b12",
+        "size": 295568
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/caveatbrush/OFL.txt",
+        "sha": "25cc0c2166fd4be442306589cc479aa4c027e9a1",
+        "size": 4444
+      }
+    },
+    {
+      "folder": "dancingscript",
+      "family": "Dancing Script",
+      "weight": "400 700",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "DancingScript[wght].ttf",
+        "path": "ofl/dancingscript/DancingScript[wght].ttf",
+        "sha": "9f521e7fb357ec9ea9820ebd36a9d7b1f72f2935",
+        "size": 133636
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/dancingscript/OFL.txt",
+        "sha": "07ff8df965f089a2b89071b3d46cfd15777634a6",
+        "size": 4443
+      }
+    },
+    {
+      "folder": "greatvibes",
+      "family": "Great Vibes",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "GreatVibes-Regular.ttf",
+        "path": "ofl/greatvibes/GreatVibes-Regular.ttf",
+        "sha": "a1327ff3b862246f1f253639040edcc473e5f3a9",
+        "size": 457588
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/greatvibes/OFL.txt",
+        "sha": "70025926f5684ebed9d119424b178faa4e0a5cc6",
+        "size": 4399
+      }
+    },
+    {
+      "folder": "pacifico",
+      "family": "Pacifico",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "Pacifico-Regular.ttf",
+        "path": "ofl/pacifico/Pacifico-Regular.ttf",
+        "sha": "27765d02ac13f241b1e207dbda7b2dd1b68280da",
+        "size": 329380
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/pacifico/OFL.txt",
+        "sha": "33864cc8de4dd3ea8f3daab1154be28577918bae",
+        "size": 4389
+      }
+    },
+    {
+      "folder": "patrickhand",
+      "family": "Patrick Hand",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "PatrickHand-Regular.ttf",
+        "path": "ofl/patrickhand/PatrickHand-Regular.ttf",
+        "sha": "fb45ccdbd344ab7f9f4ae98792521405e48cda3e",
+        "size": 214772
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/patrickhand/OFL.txt",
+        "sha": "4d5f9447f48357b6a4ac294604954b274059d119",
+        "size": 4376
+      }
+    },
+    {
+      "folder": "sacramento",
+      "family": "Sacramento",
+      "weight": "400",
+      "license": "OFL-1.1",
+      "font": {
+        "name": "Sacramento-Regular.ttf",
+        "path": "ofl/sacramento/Sacramento-Regular.ttf",
+        "sha": "cfd2eabc8699f40b4af3fcd82425c2e434377cd4",
+        "size": 79696
+      },
+      "licenseFile": {
+        "name": "OFL.txt",
+        "path": "ofl/sacramento/OFL.txt",
+        "sha": "ab66add4d8995ca32408b2098794791852644676",
+        "size": 4431
+      }
+    },
+    {
+      "folder": "satisfy",
+      "family": "Satisfy",
+      "weight": "400",
+      "license": "Apache-2.0",
+      "font": {
+        "name": "Satisfy-Regular.ttf",
+        "path": "apache/satisfy/Satisfy-Regular.ttf",
+        "sha": "9f23660e9506606cfcb3a19987eaef33918d4704",
+        "size": 47928
+      },
+      "licenseFile": {
+        "name": "LICENSE.txt",
+        "path": "apache/satisfy/LICENSE.txt",
+        "sha": "d645695673349e3947e8e5ae42332d0ac3164cd7",
+        "size": 11358
+      }
+    }
+  ]
+}

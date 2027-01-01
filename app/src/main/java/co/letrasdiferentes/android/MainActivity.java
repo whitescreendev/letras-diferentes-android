@@ -23,6 +23,7 @@ public final class MainActivity extends ComponentActivity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/";
     private static final String SITE = "https://letrasdiferentes.co";
+    private static final String FONT_CSS = "https://fonts.googleapis.com/css2?family=Allura&family=Caveat:wght@400..700&family=Caveat+Brush&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pacifico&family=Patrick+Hand&family=Sacramento&family=Satisfy&display=swap";
     private static final int PICK_FILE = 100, SAVE_FILE = 101, SPEECH = 102;
     private WebView web;
     private ExportStore exports;
@@ -82,7 +83,8 @@ public final class MainActivity extends ComponentActivity {
         if (!local(u)) return false;
         String p = u.getPath();
         return p == null || p.isEmpty() || Arrays.asList("/", "/index.html", "/mx/", "/mx/index.html", "/us/", "/us/index.html",
-            "/sobre/", "/sobre/index.html", "/privacidade/", "/privacidade/index.html", "/privacy-app/", "/privacy-app/index.html").contains(p);
+            "/sobre/", "/sobre/index.html", "/privacidade/", "/privacidade/index.html", "/privacy-app/", "/privacy-app/index.html", "/assets/fonts/index.html").contains(p) ||
+            p.matches("/assets/fonts/(allura|caveat|caveatbrush|dancingscript|greatvibes|pacifico|patrickhand|sacramento|satisfy)/LICENSE[.]txt");
     }
 
     private class LocalClient extends WebViewClient {
@@ -107,9 +109,7 @@ public final class MainActivity extends ComponentActivity {
             Uri uri = request.getUrl();
             if (!"GET".equals(request.getMethod())) return deny();
             if (local(uri)) return asset(uri);
-            // Only the website's existing Google Fonts provider may load remote resources.
-            String host = uri.getHost();
-            if ("https".equals(uri.getScheme()) && ("fonts.googleapis.com".equals(host) || "fonts.gstatic.com".equals(host))) return null;
+            // All runtime content is packaged. External links and voice use explicit Android intents.
             return deny();
         }
         @Override public void onReceivedError(WebView view,WebResourceRequest request,WebResourceError error) {
@@ -130,15 +130,29 @@ public final class MainActivity extends ComponentActivity {
         try {
             String mime = file.endsWith(".html")?"text/html":file.endsWith(".js")?"text/javascript":
                 file.endsWith(".css")?"text/css":file.endsWith(".svg")?"image/svg+xml":
-                file.endsWith(".webp")?"image/webp":file.endsWith(".png")?"image/png":"application/octet-stream";
+                file.endsWith(".webp")?"image/webp":file.endsWith(".png")?"image/png":
+                file.endsWith(".ttf")?"font/ttf":file.endsWith(".txt")?"text/plain":"application/octet-stream";
             Map<String,String> headers = new HashMap<>();
             headers.put("X-Content-Type-Options","nosniff");
             if (file.endsWith(".html")) headers.put("Content-Security-Policy",
-                "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; " +
-                "img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' data: blob:; "+
+                "default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; " +
+                "img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; "+
                 "object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'");
             String encoding = (mime.startsWith("text/") || mime.endsWith("svg+xml")) ? "UTF-8" : null;
-            return new WebResourceResponse(mime,encoding,200,"OK",headers,getAssets().open(file));
+            InputStream data = getAssets().open(file);
+            if (file.equals("index.html") || file.equals("mx/index.html") || file.equals("us/index.html")) {
+                // App-only adjustment: preserve the frozen source HTML; use bundled fonts instead of contacting Google.
+                try (InputStream in = data; ByteArrayOutputStream buffer = new ByteArrayOutputStream()) {
+                    byte[] chunk = new byte[32768]; int count;
+                    while ((count = in.read(chunk)) != -1) buffer.write(chunk, 0, count);
+                    String html = new String(buffer.toByteArray(), StandardCharsets.UTF_8)
+                        .replace("<link rel=\"preconnect\" href=\"https://fonts.googleapis.com\">", "")
+                        .replace("<link rel=\"preconnect\" href=\"https://fonts.gstatic.com\" crossorigin>", "")
+                        .replace(FONT_CSS, "/assets/handwriting-fonts.css");
+                    data = new ByteArrayInputStream(html.getBytes(StandardCharsets.UTF_8));
+                }
+            }
+            return new WebResourceResponse(mime,encoding,200,"OK",headers,data);
         } catch (IOException ex) { return deny(); }
     }
 
@@ -317,7 +331,7 @@ public final class MainActivity extends ComponentActivity {
     private void handleBack() {
         if(web==null||!trusted){finish();return;}
         web.evaluateJavascript("window.LDAndroidRuntime ? window.LDAndroidRuntime.closeOverlay() : false",result->{
-            if("true".equals(result))return;
+            if(web==null || isFinishing() || "true".equals(result))return;
             if(web.canGoBack())web.goBack();else finish();
         });
     }

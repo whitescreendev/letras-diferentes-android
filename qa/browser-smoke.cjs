@@ -3,8 +3,8 @@
 const {chromium}=require('playwright');
 const http=require('node:http'),fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict');
 const root=path.resolve(__dirname,'../app/src/main/assets');
-const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml'};
-const csp="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; img-src 'self' data: blob:; font-src 'self' https://fonts.gstatic.com data:; connect-src 'self' data: blob:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
+const mime={'.html':'text/html; charset=utf-8','.js':'text/javascript; charset=utf-8','.css':'text/css; charset=utf-8','.webp':'image/webp','.svg':'image/svg+xml','.ttf':'font/ttf','.txt':'text/plain; charset=utf-8'};
+const csp="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; connect-src 'self' data: blob:; object-src 'none'; frame-src 'none'; base-uri 'none'; form-action 'none'";
 const server=http.createServer((req,res)=>{
  try{
    let p=decodeURIComponent(new URL(req.url,'http://localhost').pathname);
@@ -14,7 +14,11 @@ const server=http.createServer((req,res)=>{
    if(!fs.existsSync(f)||!fs.statSync(f).isFile()){res.writeHead(404);return res.end();}
    res.setHeader('Content-Type',mime[path.extname(f)]||'application/octet-stream');
    if(f.endsWith('.html'))res.setHeader('Content-Security-Policy',csp);
-   res.end(fs.readFileSync(f));
+   let data=fs.readFileSync(f);
+   if(['index.html','mx/index.html','us/index.html'].includes(path.relative(root,f))){
+     data=data.toString('utf8').replaceAll('<link rel="preconnect" href="https://fonts.googleapis.com">','').replaceAll('<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>','').replaceAll('https://fonts.googleapis.com/css2?family=Allura&family=Caveat:wght@400..700&family=Caveat+Brush&family=Dancing+Script:wght@400..700&family=Great+Vibes&family=Pacifico&family=Patrick+Hand&family=Sacramento&family=Satisfy&display=swap','/assets/handwriting-fonts.css');
+   }
+   res.end(data);
  }catch(e){res.writeHead(500);res.end();}
 });
 (async()=>{
@@ -47,6 +51,8 @@ const server=http.createServer((req,res)=>{
    }
    await page.goto(url+'/',{waitUntil:'domcontentloaded'});
    await page.waitForFunction(()=>window.FSDMarketFonts?.getScope('quick').length===316);
+   const faces=await page.evaluate(async()=>{const result=[];for(const name of ['Allura','Caveat','Caveat Brush','Dancing Script','Great Vibes','Pacifico','Patrick Hand','Sacramento','Satisfy']){const f=await document.fonts.load('400 22px "'+name+'"');result.push(f.length>0&&f.every(x=>x.status==='loaded'));}return result;});
+   assert.deepEqual(faces,Array(9).fill(true),'All nine local handwriting fonts must load');
    await page.locator('#quick-input').fill('Ação Brasil');
    await page.waitForFunction(()=>document.getElementById('quick-grid')?.__fsdRawValue==='Ação Brasil');
    await page.locator('#quick-copy').click();

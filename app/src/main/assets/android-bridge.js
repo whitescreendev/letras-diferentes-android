@@ -141,11 +141,11 @@
     editor.dispatchEvent(new Event('input',{bubbles:true}));
   }
   function closeOverlay(){
-    const modals=[...document.querySelectorAll('.tw-modal.open,.lf-modal.open')];
+    const modals=[...document.querySelectorAll('.tw-modal.open,.lf-modal.open,.lf-modal.lf-open')];
     if(modals.length) {
       const m=modals[modals.length-1];
-      const close=m.querySelector('.tw-modal-close,.lf-modal-close,[data-close]');
-      if(close)close.click();else m.classList.remove('open');
+      const close=m.querySelector('.tw-modal-close,.lf-modal-close,#lf194-cert-close,[data-close]');
+      if(close)close.click();else {m.classList.remove('open','lf-open');m.style.display='none';}
       return true;
     }
     return false;

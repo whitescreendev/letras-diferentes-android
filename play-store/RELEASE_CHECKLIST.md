@@ -1,0 +1,10 @@
+# Checklist — owner-controlled Play release
+1. Verify successful CI build and native QA, inspect screenshots and install APK on a real phone. Test DOCX/PDF with text layers, file selection/save/share, optional speech, keyboard, rotation, offline fonts.
+2. Confirm permanent application ID before uploading; this is the identifier of the published app.
+3. Publish and verify `docs/privacy/index.html` at a public HTTPS URL. GitHub repository Settings → Pages → Deploy from a branch → main and /docs → Save is one independent hosting option, if the account permits it. Never change the live website as part of this app workflow.
+4. Supply developer support email and complete owner contact/identity verification. Upload the listing, icon, feature graphic, and real screenshots; complete Ads, App access, Target audience, Content rating and Data safety based on actual behavior.
+5. Sign the release AAB with an owner-held upload key (RSA 2048 or greater). Google Play App Signing manages the distribution signing key. Create/store upload key only on a trusted local computer. Never commit the keystore, passwords or private keys. Use `sign-aab-windows.bat` or Android Studio/JDK locally; preserve the key and backups.
+6. Upload the signed AAB to internal testing first. If the developer account is personal and created after November 13, 2023, Google's current rules require 12 opted-in closed testers continuously for at least 14 days, then apply for production access. Other accounts should follow their actual Console prerequisites.
+7. Only submit for review after the owner confirms actual Data Safety declarations, listing and all checks. Approval is not guaranteed.
+
+Sources checked 2027-01-01: API requirements https://support.google.com/googleplay/android-developer/answer/11926878 ; testing https://support.google.com/googleplay/android-developer/answer/14151465 ; Play signing https://support.google.com/googleplay/android-developer/answer/9842756 ; store setup https://support.google.com/googleplay/android-developer/answer/9859152

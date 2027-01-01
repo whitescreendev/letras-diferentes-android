@@ -25,3 +25,9 @@
 - Review remote fonts and license notices, app-specific privacy URL, Data Safety and store assets.
 - Confirm package ID and configure owner-controlled upload signing key; never put signing material in this public repository.
 - Google Play review is not guaranteed, and no submission has been made.
+
+## V1 release-readiness changes (pending new CI)
+- Offline packaging of the nine existing handwriting fonts and their exact license files, source commit and Git blob hashes locked. Direct INTERNET permission removed.
+- Android backup/device transfer disabling rules; themed icon; native Back fix. Original site assets remain byte-identical.
+- New native instrumentation job and screenshots; current result pending.
+- New store listing drafts, contact and privacy publication gates in play-store/.
