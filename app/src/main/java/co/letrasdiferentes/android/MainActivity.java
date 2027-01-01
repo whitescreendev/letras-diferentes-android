@@ -1,6 +1,7 @@
 package co.letrasdiferentes.android;
 
-import android.app.Activity;
+import androidx.activity.ComponentActivity;
+import androidx.activity.OnBackPressedCallback;
 import android.content.*;
 import android.graphics.Color;
 import android.net.Uri;
@@ -18,7 +19,7 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 import java.util.*;
 
-public final class MainActivity extends Activity {
+public final class MainActivity extends ComponentActivity {
     private static final String HOST = "appassets.androidplatform.net";
     private static final String HOME = "https://" + HOST + "/";
     private static final String SITE = "https://letrasdiferentes.co";
@@ -70,9 +71,9 @@ public final class MainActivity extends Activity {
         web.setWebViewClient(new LocalClient());
         web.setWebChromeClient(new ChromeClient());
         web.setDownloadListener((url,userAgent,contentDisposition,mimetype,contentLength)->toast("Use o botão Salvar para exportar o arquivo."));
-        if (Build.VERSION.SDK_INT >= 33) {
-            getOnBackInvokedDispatcher().registerOnBackInvokedCallback(android.window.OnBackInvokedDispatcher.PRIORITY_DEFAULT, this::handleBack);
-        }
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override public void handleOnBackPressed() { handleBack(); }
+        });
         if (saved == null || web.restoreState(saved)==null) web.loadUrl(HOME);
     }
 
@@ -320,7 +321,6 @@ public final class MainActivity extends Activity {
             if(web.canGoBack())web.goBack();else finish();
         });
     }
-    @Override public void onBackPressed(){handleBack();}
     @Override protected void onSaveInstanceState(Bundle out){super.onSaveInstanceState(out);if(web!=null)web.saveState(out);}
     @Override protected void onDestroy(){
         trusted=false;
